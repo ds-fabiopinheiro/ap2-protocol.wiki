@@ -12,8 +12,8 @@ Esta Wiki é um índice. O conteúdo fica nos arquivos do repositório, para que
 | Publicação (Space, Vercel, Supabase) | [`deploy/README.md`](https://github.com/ds-fabiopinheiro/ap2-protocol/blob/homolog-deploy/deploy/README.md) |
 | Backlog v3–v6 (épicos, features, PBIs, tasks e estimativas) | [`docs/backlog/README.md`](https://github.com/ds-fabiopinheiro/ap2-protocol/blob/homolog-deploy/docs/backlog/README.md) |
 | Cenários de teste (BDD) | [`docs/backlog/out/bdd`](https://github.com/ds-fabiopinheiro/ap2-protocol/tree/homolog-deploy/docs/backlog/out/bdd) |
-| Issues da v3 | [Milestone v3](https://github.com/ds-fabiopinheiro/ap2-protocol/milestone/1) (issues #10 a #38) |
-| Quadro do backlog | [Project "AP2 homologação — backlog"](https://github.com/users/ds-fabiopinheiro/projects/2) (privado) |
+| Issues do backlog | [Milestones v3 a v6](https://github.com/ds-fabiopinheiro/ap2-protocol/milestones): v3 #10 a #38, v4 #42 a #64, v5 #65 a #96, v6 #97 a #123 |
+| Quadro (status, ordem, prioridade, impedimentos) | [Project "AP2 homologação — backlog"](https://github.com/users/ds-fabiopinheiro/projects/2) (privado) |
 
 ## Ambiente publicado (v2)
 
@@ -28,5 +28,7 @@ Esta Wiki é um índice. O conteúdo fica nos arquivos do repositório, para que
 | Versão | Branch | Situação |
 |---|---|---|
 | v2 | `homolog-deploy` | Publicada |
-| v3 | `homolog-v3` | Planejada (milestone v3) |
-| v4–v6 | `homolog-v4` … `homolog-v6` | Planejadas no backlog; issues ainda não criadas |
+| v3 | `homolog-v3` | Planejada (milestone v3, P0) |
+| v4 | `homolog-v4` | Planejada (milestone v4, P1) |
+| v5 | `homolog-v5` | Planejada (milestone v5, P2) |
+| v6 | `homolog-v6` | Planejada (milestone v6, P3) |
